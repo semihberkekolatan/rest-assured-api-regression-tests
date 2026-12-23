@@ -1,0 +1,21 @@
+# Byte-compiled / target
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# Logs
+*.log
+
+# IDE Dosyaları
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# OS Dosyaları
+.DS_Store
+Thumbs.db
